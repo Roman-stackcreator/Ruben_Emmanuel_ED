@@ -1,3 +1,5 @@
+//Emmanuel roman bañuelos
+/* Nodo de un árbol binario de enteros con método para insertar un valor. */
 public class Nodo {
     private Nodo izq;
     private Nodo der;
@@ -18,8 +20,7 @@ public class Nodo {
     public Nodo getDer() {
         return der;
     }
-
-    // Inserta un valor 
+ 
    public void insertar(int valor) {
     Nodo actual = this;
     while (actual != null) {

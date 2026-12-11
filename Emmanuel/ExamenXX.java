@@ -1,3 +1,5 @@
+//Emmanuel roman bañuelos
+/* Recorre un directorio fijo de Windows y lista recursivamente sus carpetas y archivos. */
 import java.io.File;
 public class  ExamenXX{
 public static void main(String[] args) {

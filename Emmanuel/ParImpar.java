@@ -1,3 +1,5 @@
+//Emmanuel roman bañuelos
+/* Lee un número por teclado y dice si es par o impar. */
 package RomanBañuelos_ED;
 import java.util.Scanner;
     public class ParImpar{
